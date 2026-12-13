@@ -156,6 +156,14 @@
   .contact-card .btn { background: #fff; color: #115e59; border-color: #fff; }
   .contact-card .btn.ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
 
+  /* Facts grid */
+  .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  @media (max-width: 640px) { .facts { grid-template-columns: 1fr; } }
+  .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .fact span { display: block; font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+  .fact b { font-weight: 600; font-size: 16px; }
+  .goal { font-size: 17px; margin-bottom: 20px; max-width: 700px; }
+
   footer { padding: 36px 0 48px; text-align: center; font-size: 13.5px; color: var(--muted); }
 
   /* Reveal on scroll */
@@ -172,6 +180,7 @@
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#looking">Looking for</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -193,7 +202,8 @@
       <span>🌍 Open to business trips</span>
     </div>
     <div class="btns">
-      <a class="btn primary" href="mailto:zuhsar00@gmail.com">✉️ Email me</a>
+      <a class="btn primary" href="tel:+998700355517">📞 Call me</a>
+      <a class="btn" href="mailto:zuhsar00@gmail.com">✉️ Email me</a>
       <a class="btn" href="https://t.me/Szk09" target="_blank" rel="noopener">✈️ Telegram</a>
       <a class="btn" href="#experience">See my experience ↓</a>
     </div>
@@ -217,13 +227,32 @@
       I combined recruiting with onboarding, hiring analytics and advising managers on people questions at MEDIAPARK.
     </p>
     <p>
+      In total I've closed about <strong>130 full-cycle vacancies</strong>, both mass hiring and targeted search,
+      across media, production, sales and operations.
+    </p>
+    <p>
       Alongside my HR work, I've founded <strong>two startups</strong>. I use AI tools every day to write job posts, prepare interviews,
       screen CVs and build reports faster.
     </p>
   </section>
 
+  <section id="looking" class="reveal">
+    <h2>What I'm looking for</h2>
+    <p class="goal">
+      An HR generalist or recruiter role where I can combine recruiting, onboarding and developing HR processes.
+    </p>
+    <div class="facts">
+      <div class="fact"><span>Desired position</span><b>HR Generalist / Recruiter</b></div>
+      <div class="fact"><span>Specializations</span><b>HR Manager · Recruitment Specialist</b></div>
+      <div class="fact"><span>Employment type</span><b>Full-time · Part-time · Project work / one-off tasks</b></div>
+      <div class="fact"><span>Work format</span><b>On-site · Remote · Hybrid</b></div>
+      <div class="fact"><span>Commute time</span><b>No preference</b></div>
+      <div class="fact"><span>Desired salary</span><b>15,000,000 UZS per month (net)</b></div>
+    </div>
+  </section>
+
   <section id="experience" class="reveal">
-    <h2>Experience</h2>
+    <h2>Experience · 2 years 6 months</h2>
 
     <div class="job">
       <div class="job-head">
@@ -295,6 +324,8 @@
         <span class="chip">Role requirements analysis</span>
         <span class="chip">Managing expectations</span>
         <span class="chip">Cross-cultural communication</span>
+        <span class="chip">Personnel assessment</span>
+        <span class="chip">Conducting interviews</span>
       </div>
     </div>
     <div class="skill-group">
@@ -333,11 +364,38 @@
     </div>
   </section>
 
+  <section id="education" class="reveal">
+    <h2>Education</h2>
+    <div class="job">
+      <div class="job-head">
+        <div>
+          <h3>Secondary education</h3>
+          <div class="role">High school diploma</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="details" class="reveal">
+    <h2>Personal details</h2>
+    <div class="facts">
+      <div class="fact"><span>Age</span><b>23 (born 28 March 2003)</b></div>
+      <div class="fact"><span>Gender</span><b>Male</b></div>
+      <div class="fact"><span>Location</span><b>Tashkent, Uzbekistan</b></div>
+      <div class="fact"><span>Citizenship</span><b>Uzbekistan · work permit for Uzbekistan</b></div>
+      <div class="fact"><span>Relocation</span><b>Not ready to relocate · ready for business trips</b></div>
+      <div class="fact"><span>Phone (preferred)</span><b><a href="tel:+998700355517">+998 70 035 55 17</a></b></div>
+      <div class="fact"><span>Email</span><b><a href="mailto:zuhsar00@gmail.com">zuhsar00@gmail.com</a></b></div>
+      <div class="fact"><span>Telegram</span><b><a href="https://t.me/Szk09" target="_blank" rel="noopener">@Szk09</a></b></div>
+    </div>
+  </section>
+
   <section id="contact" class="reveal">
     <div class="contact-card">
       <h3>Let's work together 🤝</h3>
       <p>Looking for a recruiter or HR generalist, or want to talk startups? I usually reply within a day.</p>
       <div class="btns">
+        <a class="btn" href="tel:+998700355517">📞 +998 70 035 55 17</a>
         <a class="btn" href="mailto:zuhsar00@gmail.com">✉️ zuhsar00@gmail.com</a>
         <a class="btn ghost" href="https://t.me/Szk09" target="_blank" rel="noopener">✈️ @Szk09</a>
       </div>
@@ -347,7 +405,7 @@
 </main>
 
 <footer>
-  © 2026 Sarvar Khakimov · Tashkent · Last updated December 2026
+  © 2026 Sarvar Khakimov · Tashkent · Last updated 13 December 2026
 </footer>
 
 <script>
