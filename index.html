@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarvar Khakimov – Recruiter & HR Generalist, Tashkent</title>
+<meta name="description" content="Sarvar Khakimov – Recruiter and HR Generalist in Tashkent, Uzbekistan. 130+ vacancies closed across Uzbekistan and the UAE. Startup founder. English, Uzbek, Russian.">
+<meta property="og:title" content="Sarvar Khakimov – Recruiter & HR Generalist">
+<meta property="og:description" content="130+ vacancies closed across Uzbekistan and the UAE. Full-cycle, mass and executive search. Startup founder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6b6b70;
+    --line: #ebe8e1;
+    --accent: #0f766e;
+    --accent-soft: #e6f4f1;
+    --warm: #f59e0b;
+    --radius: 18px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111214;
+      --card: #1a1b1e;
+      --text: #f2f2f3;
+      --muted: #a1a1a8;
+      --line: #2a2b2f;
+      --accent: #2dd4bf;
+      --accent-soft: #12302c;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .logo { font-weight: 800; color: var(--text); letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  nav ul { display: flex; gap: 22px; list-style: none; font-size: 14px; }
+  nav ul a { color: var(--muted); font-weight: 500; }
+  nav ul a:hover { color: var(--text); text-decoration: none; }
+  @media (max-width: 640px) { nav ul { display: none; } }
+
+  /* Hero */
+  .hero { padding: 72px 0 48px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--accent-soft); color: var(--accent);
+    padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+  }
+  .badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 2s infinite; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  .hero h1 {
+    font-size: clamp(36px, 6vw, 56px); line-height: 1.08;
+    letter-spacing: -0.035em; font-weight: 800; margin: 20px 0 14px;
+  }
+  .hero h1 .wave { display: inline-block; animation: wave 2.4s ease-in-out 1; transform-origin: 70% 70%; }
+  @keyframes wave { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(14deg); } 20%,40% { transform: rotate(-8deg); } }
+  .hero p.lead { font-size: 19px; color: var(--muted); max-width: 640px; }
+  .hero p.lead strong { color: var(--text); font-weight: 600; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font-size: 14px; color: var(--muted); }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 20px; border-radius: 12px; font-weight: 600; font-size: 15px;
+    border: 1px solid var(--line); color: var(--text); background: var(--card);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  @media (prefers-color-scheme: dark) { .btn.primary { color: #062a26; } }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 8px 0 24px; }
+  @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+  .stat {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 18px;
+  }
+  .stat b { display: block; font-size: 30px; font-weight: 800; letter-spacing: -0.03em; color: var(--accent); }
+  .stat span { font-size: 13.5px; color: var(--muted); }
+
+  /* Sections */
+  section { padding: 44px 0; border-top: 1px solid var(--line); }
+  section h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: .12em;
+    color: var(--muted); font-weight: 700; margin-bottom: 22px;
+  }
+  .about p { font-size: 17px; margin-bottom: 14px; max-width: 700px; }
+
+  /* Timeline */
+  .job {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px; margin-bottom: 16px;
+  }
+  .job-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+  .job h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.01em; }
+  .job .role { color: var(--accent); font-weight: 600; font-size: 15px; }
+  .job .when { font-size: 13.5px; color: var(--muted); text-align: right; white-space: nowrap; }
+  .job ul { margin: 14px 0 0 18px; }
+  .job li { margin-bottom: 6px; }
+  .job li::marker { color: var(--accent); }
+  .highlight {
+    display: inline-block; background: var(--accent-soft); color: var(--accent);
+    font-weight: 600; font-size: 13px; padding: 4px 10px; border-radius: 8px; margin-top: 12px;
+  }
+  .tag-new { background: #fef3c7; color: #92400e; }
+  @media (prefers-color-scheme: dark) { .tag-new { background: #3b2a0a; color: #fbbf24; } }
+
+  /* Skills */
+  .skill-group { margin-bottom: 20px; }
+  .skill-group h4 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-size: 14px; padding: 6px 12px; border-radius: 999px;
+    background: var(--card); border: 1px solid var(--line);
+  }
+
+  /* Languages */
+  .langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (max-width: 640px) { .langs { grid-template-columns: 1fr; } }
+  .lang { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  .lang b { display: block; font-size: 17px; }
+  .lang span { font-size: 14px; color: var(--muted); }
+  .bar { height: 6px; background: var(--line); border-radius: 6px; margin-top: 10px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); border-radius: 6px; }
+
+  /* Contact */
+  .contact-card {
+    background: linear-gradient(135deg, var(--accent), #115e59);
+    color: #fff; border-radius: 24px; padding: 40px 32px; text-align: center;
+  }
+  .contact-card h3 { font-size: 28px; letter-spacing: -0.02em; margin-bottom: 8px; }
+  .contact-card p { opacity: .9; max-width: 520px; margin: 0 auto; }
+  .contact-card .btns { justify-content: center; }
+  .contact-card .btn { background: #fff; color: #115e59; border-color: #fff; }
+  .contact-card .btn.ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
+
+  footer { padding: 36px 0 48px; text-align: center; font-size: 13.5px; color: var(--muted); }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } * { animation: none !important; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">Sarvar<span>.</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#startups">Startups</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <span class="badge"><span class="dot"></span> Open to HR &amp; recruiting roles</span>
+    <h1>Hi, I'm Sarvar <span class="wave">👋</span><br>I help companies find the right people.</h1>
+    <p class="lead">
+      <strong>Recruiter &amp; HR Generalist</strong> with experience in <strong>Uzbekistan and the UAE</strong>.
+      I've closed <strong>130+ vacancies</strong> from start to finish, from mass hiring to hard-to-find specialists.
+      I'm also a <strong>startup founder</strong> building tools that make hiring faster.
+    </p>
+    <div class="meta">
+      <span>📍 Tashkent, Uzbekistan</span>
+      <span>🌍 Open to business trips</span>
+      <span>💬 English · Uzbek · Russian</span>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="mailto:zuhsar00@gmail.com">✉️ Email me</a>
+      <a class="btn" href="https://t.me/Szk09" target="_blank" rel="noopener">✈️ Telegram</a>
+      <a class="btn" href="#experience">See my experience ↓</a>
+    </div>
+  </header>
+
+  <div class="stats reveal">
+    <div class="stat"><b>130+</b><span>vacancies closed</span></div>
+    <div class="stat"><b>~1 mo</b><span>average time to hire</span></div>
+    <div class="stat"><b>2</b><span>countries hired in</span></div>
+    <div class="stat"><b>3</b><span>working languages</span></div>
+  </div>
+
+  <section id="about" class="about reveal">
+    <h2>About me</h2>
+    <p>
+      I'm a recruiter who loves the full journey of hiring: understanding what a manager really needs,
+      finding people others miss, and making sure new hires feel welcome from day one.
+    </p>
+    <p>
+      I started my recruiting career in <strong>Dubai</strong>, hiring for media, production and operations roles
+      on an international market, with candidates and managers from many countries. Back in <strong>Tashkent</strong>,
+      I combined recruiting with onboarding, hiring analytics and advising managers on people questions at MEDIAPARK.
+    </p>
+    <p>
+      Alongside my HR work, I've started <strong>several startups</strong>. Most of them are focused on making
+      recruitment smarter. I use AI tools every day to write job posts, prepare interviews,
+      screen CVs and build reports faster.
+    </p>
+  </section>
+
+  <section id="experience" class="reveal">
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <div>
+          <h3>MEDIAPARK</h3>
+          <div class="role">HR Specialist / Recruiter</div>
+        </div>
+        <div class="when">Jul 2026 – Dec 2026<br>Tashkent, Uzbekistan</div>
+      </div>
+      <ul>
+        <li>Ran full-cycle recruitment, from a manager's request to the new hire's first day.</li>
+        <li>Organized mass hiring for high-volume roles and kept to planned deadlines.</li>
+        <li>Sourced niche specialists through direct search and Boolean search on HeadHunter, LinkedIn and Telegram channels.</li>
+        <li>Ran competency-based interviews and sent only relevant candidates to the final stage.</li>
+        <li>Owned onboarding: first-day welcome, ongoing support and probation-period follow-up.</li>
+        <li>Built hiring reports (time to fill, candidate sources) in Excel and Google Sheets.</li>
+        <li>Advised managers on hiring and people management.</li>
+        <li>Used AI tools to speed up job posts, interview questions, CV screening, Boolean strings and reports.</li>
+      </ul>
+      <span class="highlight">30 vacancies closed in 6 months · ~1 month average time to hire</span>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div>
+          <h3>Sihun Media</h3>
+          <div class="role">Recruiter</div>
+        </div>
+        <div class="when">Mar 2023 – Feb 2025<br>Dubai, UAE</div>
+      </div>
+      <ul>
+        <li>Ran full-cycle recruitment for media, production and operations roles on the international market.</li>
+        <li>Sourced through LinkedIn Recruiter, Indeed, GulfJobs, Dubizzle, HeadHunter and Telegram groups.</li>
+        <li>Built my own candidate database for repeat hiring.</li>
+        <li>Ran competency interviews, structured assessments and reference checks, evaluating team fit as well as experience.</li>
+        <li>Worked directly with department heads to define roles and write job descriptions.</li>
+        <li>Guided candidates from first contact to offer and negotiated terms, which kept offer acceptance high.</li>
+        <li>Worked with multinational candidates and managers every day.</li>
+      </ul>
+      <span class="highlight">~100 vacancies closed in 2 years, on schedule</span>
+    </div>
+  </section>
+
+  <section id="startups" class="reveal">
+    <h2>Startups</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <div>
+          <h3>Telegram-based ATS for recruiters</h3>
+          <div class="role">Founder</div>
+        </div>
+        <div class="when">2026 – present</div>
+      </div>
+      <p style="margin-top:12px">
+        An applicant tracking system built for mass hiring. It connects directly to Telegram channels, where much of
+        the hiring in Uzbekistan and Central Asia already happens. Recruiters can collect, sort and manage candidates
+        in one place instead of juggling chats and spreadsheets.
+      </p>
+      <span class="highlight tag-new">In progress</span>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div>
+          <h3>Earlier ventures</h3>
+          <div class="role">Founder / Co-founder</div>
+        </div>
+      </div>
+      <p style="margin-top:12px">
+        I've launched several early-stage startups. Each one taught me how to test an idea quickly, talk to real users
+        and build a small team, and I bring those skills to every company I recruit for.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2>Skills</h2>
+    <div class="skill-group">
+      <h4>Recruitment</h4>
+      <div class="chips">
+        <span class="chip">Full-cycle recruitment</span>
+        <span class="chip">Mass hiring</span>
+        <span class="chip">Executive &amp; niche search</span>
+        <span class="chip">Headhunting</span>
+        <span class="chip">International recruitment</span>
+        <span class="chip">Boolean / X-Ray search</span>
+        <span class="chip">Sourcing</span>
+        <span class="chip">Competency interviews</span>
+        <span class="chip">Structured interviews</span>
+        <span class="chip">Reference checks</span>
+        <span class="chip">Offer negotiation</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>HR</h4>
+      <div class="chips">
+        <span class="chip">Onboarding</span>
+        <span class="chip">HR analytics &amp; hiring metrics</span>
+        <span class="chip">Soft-skills assessment</span>
+        <span class="chip">Working with hiring managers</span>
+        <span class="chip">Role requirements analysis</span>
+        <span class="chip">Managing expectations</span>
+        <span class="chip">Cross-cultural communication</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>Tools</h4>
+      <div class="chips">
+        <span class="chip">LinkedIn Recruiter</span>
+        <span class="chip">HeadHunter</span>
+        <span class="chip">Indeed</span>
+        <span class="chip">ATS</span>
+        <span class="chip">MS Excel</span>
+        <span class="chip">Google Workspace</span>
+        <span class="chip">Claude &amp; AI tools</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="languages" class="reveal">
+    <h2>Languages</h2>
+    <div class="langs">
+      <div class="lang"><b>Uzbek</b><span>Native</span><div class="bar"><i style="width:100%"></i></div></div>
+      <div class="lang"><b>English</b><span>C1 · Advanced</span><div class="bar"><i style="width:85%"></i></div></div>
+      <div class="lang"><b>Russian</b><span>B2 · Upper-intermediate</span><div class="bar"><i style="width:70%"></i></div></div>
+    </div>
+  </section>
+
+  <section id="certificates" class="reveal">
+    <h2>Certificates</h2>
+    <div class="job">
+      <div class="job-head">
+        <div>
+          <h3>Corporate Recruiting Professional</h3>
+          <div class="role">American Staffing Association</div>
+        </div>
+        <div class="when">2025</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="contact-card">
+      <h3>Let's work together 🤝</h3>
+      <p>Looking for a recruiter or HR generalist, or want to talk startups? I usually reply within a day.</p>
+      <div class="btns">
+        <a class="btn" href="mailto:zuhsar00@gmail.com">✉️ zuhsar00@gmail.com</a>
+        <a class="btn ghost" href="https://t.me/Szk09" target="_blank" rel="noopener">✈️ @Szk09</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Sarvar Khakimov · Tashkent · Last updated December 2026
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
